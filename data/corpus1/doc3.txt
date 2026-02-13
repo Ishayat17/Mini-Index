@@ -1,0 +1,1 @@
+Airports in Canada can have 100 ms delays.

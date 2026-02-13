@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "num_docs": 3,
+    "positional": false,
+    "preprocessor": {
+      "do_casefold": true,
+      "do_lemmatize": true,
+      "keep_numbers": true,
+      "normalize_dates": true
+    }
+  },
+  "doc_id_map": {
+    "1": "doc1.txt",
+    "2": "doc2.txt",
+    "3": "doc3.txt"
+  },
+  "df": {
+    "is": 1,
+    "date:2026-01-01": 1,
+    "common": 1,
+    "nova": 1,
+    "scotia": 1,
+    "airport": 3,
+    "utf-8": 1,
+    "ha": 1,
+    "word-level": 1,
+    "matter": 1,
+    "at": 1,
+    "tokenization": 1,
+    "waited": 1,
+    "the": 1,
+    "10h": 1,
+    "i": 1,
+    "have": 1,
+    "delay": 1,
+    "canada": 1,
+    "100": 1,
+    "m": 1,
+    "can": 1,
+    "in": 1
+  },
+  "index": {
+    "is": [
+      1
+    ],
+    "date:2026-01-01": [
+      1
+    ],
+    "common": [
+      1
+    ],
+    "nova": [
+      1
+    ],
+    "scotia": [
+      1
+    ],
+    "airport": [
+      1,
+      2,
+      3
+    ],
+    "utf-8": [
+      1
+    ],
+    "ha": [
+      1
+    ],
+    "word-level": [
+      2
+    ],
+    "matter": [
+      2
+    ],
+    "at": [
+      2
+    ],
+    "tokenization": [
+      2
+    ],
+    "waited": [
+      2
+    ],
+    "the": [
+      2
+    ],
+    "10h": [
+      2
+    ],
+    "i": [
+      2
+    ],
+    "have": [
+      3
+    ],
+    "delay": [
+      3
+    ],
+    "canada": [
+      3
+    ],
+    "100": [
+      3
+    ],
+    "m": [
+      3
+    ],
+    "can": [
+      3
+    ],
+    "in": [
+      3
+    ]
+  }
+}
